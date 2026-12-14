@@ -85171,11 +85171,23 @@
         "description": "Scam NFT masquerading as Official Solana NFT",
         "website": "https://www.smackedexperience.io/Blog_Content/stop-getting-scammed"
       }
+    },
+    {
+      "chainId": 101,
+      "address": "BYbfgn491deiSTApQnXmV4DpkiDHUXJYYoc11U6fB1By",
+      "symbol": "DOOB",
+      "name": "Doobie Coin",
+      "decimals": 9,
+      "logoURI": "https://raw.githubusercontent.com/xxmafiaxxx/doobietokens/main/doobiecoin.png",
+      "extensions": {
+        "description": "Doobie Coin (DOOB) is the token for Doobie (doobie.me), a Brooklyn startup building NYC drone delivery and LiDAR city mapping.",
+        "website": "https://www.doobie.me"
+      }
     }
   ],
   "version": {
     "major": 0,
-    "minor": 3,
-    "patch": 3
+    "minor": 4,
+    "patch": 0
   }
 }
